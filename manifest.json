@@ -1,0 +1,25 @@
+{
+  "name": "BASS FREQ. — Subwoofer Tester",
+  "short_name": "BASS FREQ.",
+  "description": "Ferramenta de teste de subwoofer — gera tons reais de 20Hz a 80Hz",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#08080e",
+  "theme_color": "#0a0a0f",
+  "orientation": "portrait",
+  "categories": ["music", "utilities"],
+  "icons": [
+    {
+      "src": "icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
